@@ -1,0 +1,26 @@
+[
+  {
+    "weight": "400",
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfecnFHGPc.woff2",
+    "path": "Asset/fonts/poppins-latin-400.3dc5d0c5.woff2",
+    "bytes": 7900
+  },
+  {
+    "weight": "500",
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlFd2JQEk.woff2",
+    "path": "Asset/fonts/poppins-latin-500.289e0afc.woff2",
+    "bytes": 7740
+  },
+  {
+    "weight": "600",
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1xlFd2JQEk.woff2",
+    "path": "Asset/fonts/poppins-latin-600.872e8629.woff2",
+    "bytes": 7992
+  },
+  {
+    "weight": "700",
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFd2JQEk.woff2",
+    "path": "Asset/fonts/poppins-latin-700.197a3cbd.woff2",
+    "bytes": 7848
+  }
+]

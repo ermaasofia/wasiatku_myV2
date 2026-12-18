@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Google Tag Manager -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-M87V7944");
+    </script>
+    <!-- End Google Tag Manager -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog | SmartWills WasiatKu</title>
+    <meta
+      name="description"
+      content="Read SmartWills WasiatKu news and articles about will writing, executors, guardianship, estate planning and online will validity in Malaysia."
+    />
+    <link rel="canonical" href="https://www.wasiatku.com.my/en/blog/" />
+    <link rel="alternate" hreflang="ms-MY" href="https://www.wasiatku.com.my/blog/" />
+    <link rel="alternate" hreflang="en-MY" href="https://www.wasiatku.com.my/en/blog/" />
+    <link rel="alternate" hreflang="x-default" href="https://www.wasiatku.com.my/blog/" />
+    <link rel="icon" type="image/png" href="/Asset/Favicon_Wk.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <style>
+      .blog-section {
+        min-height: calc(100vh - var(--nav-height));
+        padding: clamp(96px, 12vw, 160px) 0 clamp(80px, 10vw, 128px);
+        background:
+          radial-gradient(circle at top left, rgba(212, 170, 84, 0.16), transparent 34%),
+          linear-gradient(180deg, #f8faf7 0%, #ffffff 100%);
+      }
+
+      .blog-section__inner {
+        width: min(calc(100% - 80px), 1200px);
+        margin-inline: auto;
+      }
+
+      .blog-section__heading {
+        margin-bottom: clamp(34px, 5vw, 56px);
+        text-align: center;
+      }
+
+      .blog-section__heading h1 {
+        margin: 0;
+        color: var(--wk-green);
+        font-size: clamp(46px, 7vw, 96px);
+        font-weight: 700;
+        line-height: 0.95;
+      }
+
+      .blog-section__heading p {
+        margin: 14px 0 0;
+        color: var(--wk-gold);
+        font-size: clamp(22px, 3vw, 38px);
+        font-weight: 700;
+      }
+
+      .blog-section__grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: clamp(22px, 2.6vw, 34px);
+      }
+
+      .blog-card {
+        overflow: hidden;
+        min-height: 100%;
+        border: 1px solid rgba(0, 79, 56, 0.1);
+        border-radius: 26px;
+        background: var(--wk-white);
+        box-shadow: 0 18px 48px rgba(0, 79, 56, 0.12);
+        transition:
+          transform 180ms ease,
+          box-shadow 180ms ease;
+      }
+
+      .blog-card:hover,
+      .blog-card:focus-within {
+        transform: translateY(-4px);
+        box-shadow: 0 24px 60px rgba(0, 79, 56, 0.16);
+      }
+
+      .blog-card__image-link {
+        display: block;
+        aspect-ratio: 16 / 10;
+        overflow: hidden;
+        background: #edf3ef;
+      }
+
+      .blog-card__image-link img {
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: cover;
+        transition: transform 220ms ease;
+      }
+
+      .blog-card:hover .blog-card__image-link img,
+      .blog-card:focus-within .blog-card__image-link img {
+        transform: scale(1.04);
+      }
+
+      .blog-card__meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+        padding: 24px 26px 0;
+        color: var(--wk-gold);
+        font-size: 13px;
+        font-weight: 700;
+      }
+
+      .blog-card h2 {
+        margin: 12px 0 0;
+        padding: 0 26px 30px;
+        font-size: clamp(19px, 2vw, 24px);
+        line-height: 1.18;
+      }
+
+      .blog-card h2 a {
+        color: #082136;
+        text-decoration: none;
+      }
+
+      .blog-card h2 a:hover,
+      .blog-card h2 a:focus-visible {
+        color: var(--wk-green);
+      }
+
+      .blog-section__actions {
+        margin-top: clamp(34px, 5vw, 56px);
+        text-align: center;
+      }
+
+      .blog-section__load-more {
+        border: 0;
+        border-radius: 999px;
+        padding: 16px 42px;
+        color: var(--wk-white);
+        font: inherit;
+        font-weight: 700;
+        background: var(--wk-gold-gradient);
+        cursor: pointer;
+        box-shadow: 0 12px 24px rgba(168, 136, 62, 0.24);
+      }
+
+      .blog-section__load-more:hover,
+      .blog-section__load-more:focus-visible {
+        transform: translateY(-1px);
+      }
+
+      .blog-section__load-more[hidden] {
+        display: none;
+      }
+
+      @media (max-width: 980px) {
+        .blog-section {
+          padding-top: 120px;
+        }
+
+        .blog-section__inner {
+          width: min(calc(100% - 36px), 680px);
+        }
+
+        .blog-section__grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+    <link rel="stylesheet" href="/blog.css" />
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-M87V7944"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <main>
+      <header class="site-header" aria-label="Main navigation">
+        <a class="site-header__brand" href="/en/" aria-label="SmartWills WasiatKu home">
+          <img src="/Asset/Web_Logo.png" alt="SmartWills WasiatKu" />
+        </a>
+
+        <div class="site-header__bar">
+          <nav class="site-header__nav" aria-label="Primary navigation">
+            <a href="/en/">Home</a>
+            <details class="site-header__nav-dropdown">
+              <summary class="site-header__nav-toggle">
+                <span>Plans &amp; Services</span>
+                <span aria-hidden="true">▾</span>
+              </summary>
+              <div class="site-header__nav-menu" aria-label="Plans and services">
+                <section class="site-header__nav-menu-group" aria-label="Plans">
+                  <h3>Plans</h3>
+                  <a href="/en/pelan-harga/#wasiatku">
+                    <img src="/Asset/Tabbed%20Form%20Icon/Wasiat_black.png" alt="" aria-hidden="true" />
+                    <span>WasiatKu</span>
+                  </a>
+                  <a href="/en/pelan-harga/#smarthibah">
+                    <img src="/Asset/Tabbed%20Form%20Icon/Hibah_black.png" alt="" aria-hidden="true" />
+                    <span>SmartHibah</span>
+                  </a>
+                  <a href="/en/pelan-harga/#package">
+                    <img src="/Asset/Tabbed%20Form%20Icon/Package_Icon.png" alt="" aria-hidden="true" />
+                    <span>Packages</span>
+                  </a>
+                </section>
+                <section class="site-header__nav-menu-group" aria-label="Services">
+                  <h3>Services</h3>
+                  <a href="/en/pelan-harga/#smartfaraid">
+                    <img src="/Asset/Tabbed%20Form%20Icon/Faraid_icon.png" alt="" aria-hidden="true" />
+                    <span>SmartFaraid</span>
+                  </a>
+                </section>
+              </div>
+            </details>
+            <a href="/en/tentang-kami/">About Us</a>
+            <a href="/en/faq/">Resources</a>
+            <a href="/en/perkongsian/">Partnerships</a>
+            <a href="/en/blog/" aria-current="page">Blog</a>
+            <a href="/en/contact/">Contact Us</a>
+          </nav>
+
+          <div class="site-header__actions" aria-label="Site actions">
+            <details class="site-header__country">
+              <summary class="site-header__country-toggle" aria-label="Select country">
+                <span class="site-header__flag-ring"><img class="site-header__flag" src="/Asset/Flags/Malaysia%20flag.png" alt="" aria-hidden="true" /></span>
+                <span>MY</span>
+                <span class="site-header__country-arrow" aria-hidden="true">▾</span>
+              </summary>
+              <div class="site-header__country-menu" aria-label="Country options">
+                <section class="site-header__country-group" aria-label="SmartWills WasiatKu countries">
+                  <h3>SmartWills WasiatKu</h3>
+                  <button class="site-header__country-option is-active" type="button" aria-current="true">
+                    <span class="site-header__flag-ring"><img src="/Asset/Flags/Malaysia%20flag.png" alt="" aria-hidden="true" /></span>
+                    <span>MY</span>
+                  </button>
+                  <button class="site-header__country-option is-muted" type="button" disabled aria-disabled="true">
+                    <span class="site-header__flag-ring"><img src="/Asset/Flags/Singapore%20flag.png" alt="" aria-hidden="true" /></span>
+                    <span>SG</span>
+                  </button>
+                  <button class="site-header__country-option is-muted" type="button" disabled aria-disabled="true">
+                    <span class="site-header__flag-ring"><img src="/Asset/Flags/Indonesia%20flag.png" alt="" aria-hidden="true" /></span>
+                    <span>ID</span>
+                  </button>
+                  <button class="site-header__country-option is-muted" type="button" disabled aria-disabled="true">
+                    <span class="site-header__flag-ring"><img src="/Asset/Flags/Brunei%20flag.png" alt="" aria-hidden="true" /></span>
+                    <span>BN</span>
+                  </button>
+                </section>
+                <section class="site-header__country-group" aria-label="SmartWills countries">
+                  <h3>SmartWills</h3>
+                  <a class="site-header__country-option" href="https://smartwills.com.my">
+                    <span class="site-header__flag-ring"><img src="/Asset/Flags/Malaysia%20flag.png" alt="" aria-hidden="true" /></span>
+                    <span>MY</span>
+                  </a>
+                  <a class="site-header__country-option" href="https://smartwills.com.sg">
+                    <span class="site-header__flag-ring"><img src="/Asset/Flags/Singapore%20flag.png" alt="" aria-hidden="true" /></span>
+                    <span>SG</span>
+                  </a>
+                  <a class="site-header__country-option" href="https://smartwills.com.hk">
+                    <span class="site-header__flag-ring"><img src="/Asset/Flags/Hong%20Kong%20flag.png" alt="" aria-hidden="true" /></span>
+                    <span>HK</span>
+                  </a>
+                  <a class="site-header__country-option" href="https://smartwills.co.th">
+                    <span class="site-header__flag-ring"><img src="/Asset/Flags/Thailand%20flag.png" alt="" aria-hidden="true" /></span>
+                    <span>TH</span>
+                  </a>
+                </section>
+              </div>
+            </details>
+            <details class="site-header__language">
+              <summary class="site-header__language-toggle" aria-label="Change language">
+                <span>EN</span>
+                <span class="site-header__language-arrow" aria-hidden="true">▾</span>
+              </summary>
+              <div class="site-header__language-menu" aria-label="Language options">
+                <a href="/blog/" lang="ms">Bahasa Malaysia</a>
+                <a class="is-active" href="/en/blog/" lang="en" aria-current="page">English</a>
+              </div>
+            </details>
+            <a class="site-header__login" href="https://app.mysmartwills.com/portal/?company_id=4">Log In</a>
+            <details class="site-header__mobile-menu">
+              <summary aria-label="Open navigation menu">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+              </summary>
+              <div class="site-header__mobile-actions" aria-label="Mobile site actions">
+                <details class="site-header__country site-header__mobile-country">
+                  <summary class="site-header__country-toggle" aria-label="Select country">
+                    <span class="site-header__flag-ring"><img class="site-header__flag" src="/Asset/Flags/Malaysia%20flag.png" alt="" aria-hidden="true" /></span>
+                    <span>MY</span>
+                    <span class="site-header__country-arrow" aria-hidden="true">▾</span>
+                  </summary>
+                  <div class="site-header__country-menu" aria-label="Country options">
+                    <section class="site-header__country-group" aria-label="SmartWills WasiatKu countries">
+                      <h3>SmartWills WasiatKu</h3>
+                      <button class="site-header__country-option is-active" type="button" aria-current="true">
+                        <span class="site-header__flag-ring"><img src="/Asset/Flags/Malaysia%20flag.png" alt="" aria-hidden="true" /></span>
+                        <span>MY</span>
+                      </button>
+                      <button class="site-header__country-option is-muted" type="button" disabled aria-disabled="true">
+                        <span class="site-header__flag-ring"><img src="/Asset/Flags/Singapore%20flag.png" alt="" aria-hidden="true" /></span>
+                        <span>SG</span>
+                      </button>
+                      <button class="site-header__country-option is-muted" type="button" disabled aria-disabled="true">
+                        <span class="site-header__flag-ring"><img src="/Asset/Flags/Indonesia%20flag.png" alt="" aria-hidden="true" /></span>
+                        <span>ID</span>
+                      </button>
+                      <button class="site-header__country-option is-muted" type="button" disabled aria-disabled="true">
+                        <span class="site-header__flag-ring"><img src="/Asset/Flags/Brunei%20flag.png" alt="" aria-hidden="true" /></span>
+                        <span>BN</span>
+                      </button>
+                    </section>
+                    <section class="site-header__country-group" aria-label="SmartWills countries">
+                      <h3>SmartWills</h3>
+                      <a class="site-header__country-option" href="https://smartwills.com.my">
+                        <span class="site-header__flag-ring"><img src="/Asset/Flags/Malaysia%20flag.png" alt="" aria-hidden="true" /></span>
+                        <span>MY</span>
+                      </a>
+                      <a class="site-header__country-option" href="https://smartwills.com.sg">
+                        <span class="site-header__flag-ring"><img src="/Asset/Flags/Singapore%20flag.png" alt="" aria-hidden="true" /></span>
+                        <span>SG</span>
+                      </a>
+                      <a class="site-header__country-option" href="https://smartwills.com.hk">
+                        <span class="site-header__flag-ring"><img src="/Asset/Flags/Hong%20Kong%20flag.png" alt="" aria-hidden="true" /></span>
+                        <span>HK</span>
+                      </a>
+                      <a class="site-header__country-option" href="https://smartwills.co.th">
+                        <span class="site-header__flag-ring"><img src="/Asset/Flags/Thailand%20flag.png" alt="" aria-hidden="true" /></span>
+                        <span>TH</span>
+                      </a>
+                    </section>
+                  </div>
+                </details>
+                <details class="site-header__mobile-language">
+                  <summary class="site-header__language-toggle" aria-label="Change language">
+                    <span>EN</span>
+                    <span class="site-header__language-arrow" aria-hidden="true">▾</span>
+                  </summary>
+                  <div class="site-header__language-menu" aria-label="Language options">
+                    <a href="/blog/" lang="ms">Bahasa Malaysia</a>
+                    <a class="is-active" href="/en/blog/" lang="en" aria-current="page">English</a>
+                  </div>
+                </details>
+                <a class="site-header__mobile-login" href="https://app.mysmartwills.com/portal/?company_id=4">Log In</a>
+              </div>
+              <nav aria-label="Mobile navigation">
+                <a href="/en/">Home</a>
+                <a href="/en/pelan-harga/">Plans &amp; Services</a>
+                <a href="/en/tentang-kami/">About Us</a>
+                <a href="/en/faq/">Resources</a>
+                <a href="/en/perkongsian/">Partnerships</a>
+                <a href="/en/blog/" aria-current="page">Blog</a>
+                <a href="/en/contact/">Contact Us</a>
+              </nav>
+            </details>
+          </div>
+        </div>
+      </header>
+
+      <section class="blog-section is-visible" aria-labelledby="blogTitle">
+        <div class="blog-section__inner">
+          <div class="blog-section__heading">
+            <h1 id="blogTitle">SmartWills WasiatKu</h1>
+            <p>News &amp; Articles</p>
+          </div>
+
+          <div class="blog-section__grid" aria-label="SmartWills articles" data-blog-grid>
+          </div>
+
+          <div class="blog-section__actions">
+            <button class="blog-section__load-more" type="button" data-blog-load-more hidden>
+              Load More
+            </button>
+          </div>
+
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" aria-label="Footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__top">
+          <div>
+            <img class="site-footer__logo" src="/Asset/Footer%20Icon/WK%20logo_horizontal.png" alt="SmartWills WasiatKu" />
+            <h2>WasiatKu Fintech Sdn. Bhd.</h2>
+            <p class="site-footer__company-id">(202301043968)</p>
+          </div>
+          <img class="site-footer__slogan" src="/Asset/Footer%20Icon/Slogan.png" alt="The smartest and fastest way" />
+        </div>
+
+        <div class="site-footer__info">
+          <div class="site-footer__contact">
+            <section>
+              <h3>Customer Service</h3>
+              <a href="tel:+60182209929">+6018-220 9929</a>
+            </section>
+            <section>
+              <h3>Email</h3>
+              <a href="mailto:enquiry@wasiatku.com.my">enquiry@wasiatku.com.my</a>
+            </section>
+          </div>
+
+          <section class="site-footer__address">
+            <h3>Address - Headquarters</h3>
+            <p>No 46A (First Floor), Jalan Ambong 1,<br />Kepong Baru 52100, Kuala Lumpur, Malaysia</p>
+            <a
+              class="site-footer__map"
+              href="https://maps.app.goo.gl/bdPqnX4pgEkWG3TC8"
+              aria-label="Open office address in Google Maps"
+            >
+              <img src="/Asset/Footer%20Icon/Google%20Maps.png" alt="" aria-hidden="true" />
+              <span>Google Maps</span>
+            </a>
+          </section>
+
+          <section class="site-footer__address">
+            <h3>Address - Training Centre</h3>
+            <p>
+              B-2-19, Blok Bougainvilla, 10 Boulevard,<br />
+              Lebuhraya Sprint, PJU6A, 47400 Petaling Jaya,<br />
+              Selangor, Malaysia
+            </p>
+          </section>
+        </div>
+
+        <div class="site-footer__bottom">
+          <div class="site-footer__legal">
+            <p>© 2023 - 2026 All rights reserved | WasiatKu.com.my</p>
+            <div class="site-footer__socials" aria-label="Social media links">
+              <a href="https://www.facebook.com/wasiatku.com.my/" aria-label="Facebook">
+                <img src="/Asset/Footer%20Icon/Facebook.png" alt="" aria-hidden="true" />
+              </a>
+              <a href="https://www.youtube.com/channel/UC4sIsrzxOq_4FgoPdi-83Rw" aria-label="Youtube">
+                <img src="/Asset/Footer%20Icon/Youtube.png" alt="" aria-hidden="true" />
+              </a>
+              <a href="https://www.instagram.com/wasiatku.com.my?igsh=MTU5bWZiMWZjZjRkMw%3D%3D%20%2F" aria-label="Instagram">
+                <img src="/Asset/Footer%20Icon/Instagram.png" alt="" aria-hidden="true" />
+              </a>
+            </div>
+          </div>
+          <img
+            class="site-footer__certifications"
+            src="/Asset/Footer%20Icon/Certification_Logo.png"
+            alt="Certification logos"
+          />
+        </div>
+      </div>
+    </footer>
+
+    <a id="chatbot-toggle" href="http://wa.me/60182209929" aria-label="Chat on WhatsApp">
+      <img src="/Asset/Suri.gif" alt="" aria-hidden="true" />
+    </a>
+    <script>
+      (() => {
+        document.querySelectorAll(".site-header__nav-dropdown").forEach((dropdown) => {
+          let closeTimer;
+
+          const openMenu = () => {
+            window.clearTimeout(closeTimer);
+            dropdown.open = true;
+          };
+
+          const closeMenu = () => {
+            window.clearTimeout(closeTimer);
+            closeTimer = window.setTimeout(() => {
+              if (!dropdown.matches(":hover") && !dropdown.matches(":focus-within")) {
+                dropdown.open = false;
+              }
+            }, 120);
+          };
+
+          dropdown.addEventListener("mouseenter", openMenu);
+          dropdown.addEventListener("mouseleave", closeMenu);
+          dropdown.addEventListener("focusin", openMenu);
+          dropdown.addEventListener("focusout", closeMenu);
+
+          dropdown.querySelector("summary")?.addEventListener("click", (event) => {
+            event.preventDefault();
+            window.location.href = "/en/pelan-harga/";
+          });
+        });
+
+        document
+          .querySelectorAll(".site-header__mobile-menu > summary")
+          .forEach((summary) => {
+            summary.addEventListener("click", (event) => {
+              const details = summary.parentElement;
+              if (details instanceof HTMLDetailsElement) {
+                event.preventDefault();
+                details.open = !details.open;
+              }
+            });
+          });
+
+      })();
+    </script>
+    <script src="/blog-sanity.js" data-blog-language="en"></script>
+  </body>
+</html>

@@ -1,0 +1,383 @@
+{
+  "version": 1,
+  "hashAlgorithm": "sha256",
+  "images": {
+    "Asset/Home_Hero_Background.webp": {
+      "originalBytes": 490958,
+      "variants": [
+        {
+          "path": "Asset/optimized/home-hero.34c697a4.webp",
+          "width": 1834,
+          "height": 858,
+          "bytes": 194218,
+          "sha256": "34c697a4dad2ff52452a5c4ac997e8adea3eb31c337251b46181b6f453376754",
+          "animated": false
+        },
+        {
+          "path": "Asset/optimized/home-hero-960.aa923b9f.webp",
+          "width": 960,
+          "height": 449,
+          "bytes": 73552,
+          "sha256": "aa923b9f81cafd73b80615f04d2d73b8ecb9761db4b6f1341f492b27a9628406",
+          "animated": false
+        }
+      ]
+    },
+    "Asset/Heropage_Hibah.webp": {
+      "originalBytes": 296536,
+      "variants": [
+        {
+          "path": "Asset/optimized/hibah-hero.2e4b9846.webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 83032,
+          "sha256": "2e4b9846deaefcae34bab2a7c1e6167a590e74b0f9eb11cb2889a7c8ac344a03",
+          "animated": false
+        },
+        {
+          "path": "Asset/optimized/hibah-hero-960.97801eb4.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 40690,
+          "sha256": "97801eb44185f4ad74f56841bd22ac016e1053fd48c990a6f1270aecb0261a1b",
+          "animated": false
+        }
+      ]
+    },
+    "Asset/Phone Mockup.webp": {
+      "originalBytes": 61718,
+      "variants": [
+        {
+          "path": "Asset/optimized/phone-mockup-480.00223629.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 25378,
+          "sha256": "00223629777ff1431ab8affd83c9d6cdd5749bee34ed0ef739cd071a88259ce8",
+          "animated": false
+        },
+        {
+          "path": "Asset/optimized/phone-mockup-720.74138a39.webp",
+          "width": 720,
+          "height": 720,
+          "bytes": 46194,
+          "sha256": "74138a396ce64bd3316703abad9a2eefb57ed636a60747e349be1a9a968f12a0",
+          "animated": false
+        },
+        {
+          "path": "Asset/optimized/phone-mockup-1080.b7932d59.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 61718,
+          "sha256": "b7932d592224f9f920b3c6509d6619c71c6625033a4ea2664a0689680a7a5703",
+          "animated": false
+        }
+      ]
+    },
+    "Asset/Flags/Brunei flag.png": {
+      "originalBytes": 185606,
+      "variants": [
+        {
+          "path": "Asset/optimized/flag-brunei.cf304dea.webp",
+          "width": 96,
+          "height": 96,
+          "bytes": 6934,
+          "sha256": "cf304dea36ca4dd60ed55e809b3e5a37839837f5846363df2cd85b2d02a9fc3f",
+          "animated": false
+        }
+      ]
+    },
+    "Asset/Flags/Hong Kong flag.png": {
+      "originalBytes": 92638,
+      "variants": [
+        {
+          "path": "Asset/optimized/flag-hong-kong.f73a6371.webp",
+          "width": 96,
+          "height": 96,
+          "bytes": 3564,
+          "sha256": "f73a6371b9b55d7fdf981a1a2716bc2b32f8787122971a6f2bb92315359be5ee",
+          "animated": false
+        }
+      ]
+    },
+    "Asset/Flags/Indonesia flag.png": {
+      "originalBytes": 79670,
+      "variants": [
+        {
+          "path": "Asset/optimized/flag-indonesia.81f5a5d0.webp",
+          "width": 96,
+          "height": 96,
+          "bytes": 1294,
+          "sha256": "81f5a5d00b15d9ebabd4e4f102ae311b28d1d2e7c7b74d84f950ca483bb30261",
+          "animated": false
+        }
+      ]
+    },
+    "Asset/Flags/Malaysia flag.png": {
+      "originalBytes": 89593,
+      "variants": [
+        {
+          "path": "Asset/optimized/flag-malaysia.f654f2b5.webp",
+          "width": 96,
+          "height": 96,
+          "bytes": 5824,
+          "sha256": "f654f2b5fba1e4be2965801cda14f6066d2fc645a96ef278d68726b5ea08cbcb",
+          "animated": false
+        }
+      ]
+    },
+    "Asset/Flags/Singapore flag.png": {
+      "originalBytes": 67044,
+      "variants": [
+        {
+          "path": "Asset/optimized/flag-singapore.1145bd1a.webp",
+          "width": 96,
+          "height": 96,
+          "bytes": 2678,
+          "sha256": "1145bd1a7a8bedc0fcd1e8e08176db26d4cf37d0ccbf3e7b8f3e1aeba4e0afdb",
+          "animated": false
+        }
+      ]
+    },
+    "Asset/Flags/Thailand flag.png": {
+      "originalBytes": 49692,
+      "variants": [
+        {
+          "path": "Asset/optimized/flag-thailand.42e886fe.webp",
+          "width": 96,
+          "height": 96,
+          "bytes": 1386,
+          "sha256": "42e886fe0608ffa9badae808b6a134aa9d87187c77b4c2b44e9dc079f739d8dd",
+          "animated": false
+        }
+      ]
+    },
+    "Asset/Icon/Selamat & Terjamin.png": {
+      "originalBytes": 6431,
+      "variants": [
+        {
+          "path": "Asset/optimized/benefit-secure.8fdb8cab.webp",
+          "width": 96,
+          "height": 96,
+          "bytes": 2736,
+          "sha256": "8fdb8cab76f8b94a498cf3c842d709aa2acf768b62011f34704735c56fabb15e",
+          "animated": false
+        }
+      ]
+    },
+    "Asset/Icon/Boleh akses bila-bila masa.png": {
+      "originalBytes": 7910,
+      "variants": [
+        {
+          "path": "Asset/optimized/benefit-anytime-access.ea56f2fb.webp",
+          "width": 96,
+          "height": 96,
+          "bytes": 3300,
+          "sha256": "ea56f2fb56de20275906fddcfee41a4d88394402ddcf6ed7dbddfbc2f703bd50",
+          "animated": false
+        }
+      ]
+    },
+    "Asset/Icon/Pensijilan.png": {
+      "originalBytes": 7859,
+      "variants": [
+        {
+          "path": "Asset/optimized/benefit-certification.1fa71d53.webp",
+          "width": 96,
+          "height": 96,
+          "bytes": 3192,
+          "sha256": "1fa71d533e2d704a865de800bd664921ce5414fd50d3b4e310f6a21a32782c08",
+          "animated": false
+        }
+      ]
+    },
+    "Asset/Icon/Sokongan Pakar.png": {
+      "originalBytes": 6651,
+      "variants": [
+        {
+          "path": "Asset/optimized/benefit-expert-support.6c833763.webp",
+          "width": 96,
+          "height": 96,
+          "bytes": 2502,
+          "sha256": "6c833763b85f1cb5b5d86c64b52a2f730ee193de47961dd24e3b381ace91f2f4",
+          "animated": false
+        }
+      ]
+    },
+    "Asset/Icon/Harga Manpu Pilih.png": {
+      "originalBytes": 9150,
+      "variants": [
+        {
+          "path": "Asset/optimized/benefit-affordable.24eb7d51.webp",
+          "width": 96,
+          "height": 96,
+          "bytes": 3714,
+          "sha256": "24eb7d51a2d908c57cc75bea7938e40e0fa1c96123670a43fbb906f17afcacaa",
+          "animated": false
+        }
+      ]
+    },
+    "Asset/Icon/Boleh Kemaskini.png": {
+      "originalBytes": 7127,
+      "variants": [
+        {
+          "path": "Asset/optimized/benefit-updates.0c8db5e4.webp",
+          "width": 96,
+          "height": 96,
+          "bytes": 2872,
+          "sha256": "0c8db5e42c66587f93842acffaf7f05f400f2250ebc333c1c474ac1f7ee1929d",
+          "animated": false
+        }
+      ]
+    },
+    "Asset/Web_Logo.png": {
+      "originalBytes": 21521,
+      "variants": [
+        {
+          "path": "Asset/optimized/web-logo-360.768a7368.webp",
+          "width": 360,
+          "height": 264,
+          "bytes": 20250,
+          "sha256": "768a736889c4bee35d87a6d54de75fdcd61c9cf9519d7c6032c087fc76aed988",
+          "animated": false
+        },
+        {
+          "path": "Asset/optimized/web-logo-455.653ccc7a.webp",
+          "width": 455,
+          "height": 334,
+          "bytes": 9458,
+          "sha256": "653ccc7a2784b36e6573d1bb3192a16e7dac914843c37787296cca083a7ce691",
+          "animated": false
+        }
+      ]
+    },
+    "Asset/Suri.gif": {
+      "originalBytes": 17772365,
+      "variants": [
+        {
+          "path": "Asset/optimized/suri-378.4104a4c8.webp",
+          "width": 378,
+          "height": 378,
+          "bytes": 2632280,
+          "sha256": "4104a4c892b00f7a93748d46dd7f84bf35580f911cb756f9ab70aac521a06183",
+          "animated": true,
+          "sourceFrames": 199,
+          "frames": 100,
+          "durationMs": 10000,
+          "loop": 0,
+          "note": "Consecutive identical source frames merged; all unique frames and exact playback timing preserved."
+        },
+        {
+          "path": "Asset/optimized/suri-poster-252.926a66c6.webp",
+          "width": 252,
+          "height": 252,
+          "bytes": 14978,
+          "sha256": "926a66c6ebdad588b0c7889ac04963bc0e758eb5fe34cfa2c455d807bdef0293",
+          "animated": false,
+          "role": "poster",
+          "quality": 90,
+          "note": "Static first animation frame; transparency preserved exactly after resizing."
+        },
+        {
+          "path": "Asset/optimized/suri-animation-252.6fdf4bf1.webp",
+          "width": 252,
+          "height": 252,
+          "bytes": 1263730,
+          "sha256": "6fdf4bf130113caa54733e4106b54125fc912e402ecae8dee5ee114a1019c6b2",
+          "animated": true,
+          "role": "animation",
+          "quality": 80,
+          "method": 4,
+          "sourceFrames": 199,
+          "frames": 100,
+          "durationMs": 10000,
+          "loop": 0,
+          "note": "All distinct source visuals and exact timing preserved; duplicate consecutive source frames merged."
+        }
+      ]
+    },
+    "Asset/Kepentingan_En/Kepentingan_EN_1.png": {
+      "originalBytes": 938052,
+      "variants": [
+        {
+          "path": "Asset/optimized/kepentingan-en-1.ed86abe2.webp",
+          "width": 779,
+          "height": 1140,
+          "bytes": 124466,
+          "sha256": "ed86abe2e0886cbd5b3d7294f294ffd50ad565014be7b303d0f3c927cd678140",
+          "animated": false,
+          "quality": 90
+        }
+      ]
+    },
+    "Asset/Kepentingan_En/Kepentingan_EN_2.png": {
+      "originalBytes": 937234,
+      "variants": [
+        {
+          "path": "Asset/optimized/kepentingan-en-2.faf056b4.webp",
+          "width": 779,
+          "height": 1140,
+          "bytes": 116330,
+          "sha256": "faf056b48a94057b0ce42beb9d75f2b16eb558290e789a4d29b6630e88ee5f0e",
+          "animated": false,
+          "quality": 90
+        }
+      ]
+    },
+    "Asset/Kepentingan_En/Kepentingan_EN_3.png": {
+      "originalBytes": 903549,
+      "variants": [
+        {
+          "path": "Asset/optimized/kepentingan-en-3.251a4bab.webp",
+          "width": 778,
+          "height": 1140,
+          "bytes": 107674,
+          "sha256": "251a4bab03c14717684f6988a107b2bf965b642bf6841c058947875191610e1c",
+          "animated": false,
+          "quality": 90
+        }
+      ]
+    },
+    "Asset/Kepentingan_En/Kepentingan_EN_4.png": {
+      "originalBytes": 1018874,
+      "variants": [
+        {
+          "path": "Asset/optimized/kepentingan-en-4.ed0764aa.webp",
+          "width": 779,
+          "height": 1140,
+          "bytes": 133944,
+          "sha256": "ed0764aafd3c17c9af581eed2c7d9936068764aed0563eb4fbebb7e39e53b874",
+          "animated": false,
+          "quality": 90
+        }
+      ]
+    },
+    "Asset/Kepentingan_En/Kepentingan_EN_5.png": {
+      "originalBytes": 913904,
+      "variants": [
+        {
+          "path": "Asset/optimized/kepentingan-en-5.24a24c38.webp",
+          "width": 779,
+          "height": 1140,
+          "bytes": 103328,
+          "sha256": "24a24c38dcd70f809ea72e9b2c04323d627c04c2607cafcf75ad8dbc714e1ce6",
+          "animated": false,
+          "quality": 90
+        }
+      ]
+    },
+    "Asset/Kepentingan_En/Kepentingan_EN_6.png": {
+      "originalBytes": 924179,
+      "variants": [
+        {
+          "path": "Asset/optimized/kepentingan-en-6.642f9596.webp",
+          "width": 778,
+          "height": 1140,
+          "bytes": 107646,
+          "sha256": "642f95968630414b2e4619e9ff08d135f7b37722b8093c17674ef4c6711e26be",
+          "animated": false,
+          "quality": 90
+        }
+      ]
+    }
+  }
+}
